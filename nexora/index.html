@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LevelUp Hub Login</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at top left, #1b3d4f, #050915);
+      color: #fff;
+    }
+
+    .card {
+      width: 380px;
+      padding: 32px 28px 26px;
+      border-radius: 26px;
+      background: radial-gradient(circle at top, #0f172a, #050816);
+      box-shadow: 0 0 30px rgba(0, 255, 200, 0.2);
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .logo-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid #2cf4c9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: #2cf4c9;
+    }
+
+    .logo-text {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .logo-text span {
+      color: #2cf4c9;
+    }
+
+    h1 {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: #9ca3af;
+      margin-bottom: 20px;
+    }
+
+    .social-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .social-btn {
+      flex: 1;
+      border-radius: 999px;
+      padding: 8px 10px;
+      border: 1px solid #1f2937;
+      background: rgba(15, 23, 42, 0.9);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      cursor: pointer;
+      color: #2cf4c9;
+      font-weight: 600;
+    }
+
+    .social-btn:hover {
+      border-color: #2cf4c9;
+      box-shadow: 0 0 12px rgba(44, 244, 201, 0.3);
+    }
+
+    .chips {
+      display: flex;
+      gap: 8px;
+      margin: 4px 0 18px;
+    }
+
+    .chip {
+      flex: 1;
+      text-align: center;
+      font-size: 11px;
+      padding: 6px 0;
+      border-radius: 999px;
+      border: 1px solid #1f2937;
+      background: rgba(15, 23, 42, 0.7);
+      cursor: pointer;
+    }
+
+    .chip.active {
+      background: linear-gradient(90deg, #2cf4c9, #00d4ff);
+      color: #020617;
+      border-color: transparent;
+      box-shadow: 0 0 16px rgba(44, 244, 201, 0.5);
+    }
+
+    label {
+      font-size: 11px;
+      color: #9ca3af;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .field {
+      margin-bottom: 12px;
+    }
+
+    .input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid #1f2937;
+      background: #020617;
+      color: #e5e7eb;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .forgot-row {
+      text-align: right;
+      font-size: 11px;
+      margin-bottom: 14px;
+    }
+
+    .forgot-row a {
+      color: #2cf4c9;
+      text-decoration: none;
+    }
+
+    .primary-btn {
+      width: 100%;
+      border-radius: 999px;
+      padding: 11px 0;
+      background: radial-gradient(circle at top left, #2cf4c9, #00d4ff);
+      border: none;
+      color: #020617;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      margin-bottom: 8px;
+      box-shadow: 0 0 20px rgba(44, 244, 201, 0.6);
+    }
+
+    .meta {
+      font-size: 11px;
+      color: #9ca3af;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .footer-row {
+      font-size: 11px;
+      color: #9ca3af;
+      text-align: center;
+    }
+
+    .footer-row a {
+      color: #2cf4c9;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <div class="logo-row">
+      <div class="logo-icon">🎓</div>
+      <div class="logo-text"><span>LevelUp</span> Hub</div>
+    </div>
+
+    <h1>Welcome back to Level Hub</h1>
+    <div class="subtitle">Ready to level up today?</div>
+
+    <div class="social-row">
+      <button class="social-btn">Continue with LinkedIn</button>
+      <button class="social-btn">Continue with Google</button>
+    </div>
+
+    <div class="chips">
+      <button class="chip active">I am a Student</button>
+      <button class="chip">I’m Professional</button>
+    </div>
+
+    <div class="field">
+      <label>Username / Email</label>
+      <input id="username" class="input" type="text" placeholder="student" />
+    </div>
+
+    <div class="field">
+      <label>Password</label>
+      <input id="password" class="input" type="password" placeholder="levelup123" />
+    </div>
+
+    <div class="forgot-row">
+      <a href="#">Forgot Password?</a>
+    </div>
+
+    <button class="primary-btn" onclick="login()">Launch My Career</button>
+
+    <div class="meta">342 new courses added one week</div>
+
+    <div class="footer-row">
+      <a href="#">Create an Account</a>
+    </div>
+  </div>
+
+  <!-- LOGIN SCRIPT -->
+  <script>
+    function login() {
+      const username = document.getElementById("username").value.trim();
+      const password = document.getElementById("password").value.trim();
+
+      if (username === "student" && password === "levelup123") {
+        window.location.href = "./dashboard.html";
+      } else {
+        alert("❌ Invalid Username or Password");
+      }
+    }
+  </script>
+
+</body>
+</html>
